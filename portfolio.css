@@ -1,0 +1,140 @@
+:root{
+    --primary-color: #2929a2;
+    --text-color: rgb(232, 206, 185);
+    --background-light: rgba(16, 17, 17, 0.2);
+    --header-height: 100vh;
+}
+*, *::before, *::after{
+    box-sizing: border-box;
+}
+html{
+    font: size 110%;
+}
+body{
+    margin:0;
+    padding:0;
+    font-family:'Work sans', Helvetica, sans-serif;
+    color:rgba(107, 143, 134, 0.533);
+    line-height:1.5;
+    overflow-x: hidden;
+
+}
+.header-background{
+    background: linear-gradient(rgba(77, 41, 4, 0.7),rgba(255,254,253,0.9)),url("https://i.imgur.com/TAn6FWz.jpg")center center fixed;
+ background-size:cover;
+text-align:center;
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+nav{
+    width:100%;
+    position:absolute;
+    top:0;
+    left:0;
+    background:rgba(150, 166, 181, 0.284);
+    padding:15px 0;
+}
+nav ul{
+    list-style:none;
+    margin:0 auto;
+    padding:0;
+    text-align:center;
+}
+
+
+nav ul li{
+    display:inline;
+    margin:0 10px;
+}
+
+nav ul li a {
+    color:rgb(224, 34, 9);
+    text-decoration:none;
+    font-family:'Unica One',cursive;
+    font-size: 1.2rem;
+}
+.header_content img{
+    max-width:250px;
+    border-radius:50%;
+}
+.header-content h1,.header-content p{
+    margin:0.5rem 0;
+    font-family:'Unica One',cursive;
+
+}
+
+#about{
+    background-color:#843b7ddc;
+    padding-left:40px;
+    padding-right:40px;
+    margin:40px;
+    border-radius:0.5%;
+    text-align:center;
+}
+.profile-photo{
+    max-width:40%;
+    height: auto;
+    border-radius:50%;
+}
+#portfolio{
+    background-color:#086262f0;
+    padding:15px;
+    border-radius:0.5%;
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.project{
+    width:200px;
+    height:200px;
+    border:1px solid #ede3bc32;
+    margin:10px;
+    display:inline-block;
+    line-height:200px;
+}
+
+#contact{
+    background-color:#b9bc0e;
+    padding:15px;
+    border-radius:0.5%;
+    text-align:center;
+}
+.td-btn{
+    padding:1px 36px;
+    text-transform:uppercase;
+    transition:background-color 0.2s ease-in-out;
+    background: color rgb(100, 154, 169);
+}
+footer{
+    background-color:rgb(12, 37, 88);
+    text-align:center;
+    padding: 10px;
+}
+
+h2{
+    color:rgba(137, 201, 215, 0.804);
+    font-family:'Unica One',cursive;
+    font-size:2.3rem;
+}
+
+a{
+    color:rgba(204, 204, 28, 0.133);
+    transition:color 0.2s ease-in-out;
+}
+a:hover{
+    color:#cada16;
+}
+
+@media(max-width:768px){
+    nav ul li{
+        display:block;
+        margin:10px 0;
+    }
+    .profile-photo{
+        width:50%;
+        margin:0 auto;
+    }
+}
